@@ -27,6 +27,7 @@ PROJECT_IMAGE_FILES = {
     "ubung-b2.webp",
     "uptime-monitor.webp",
 }
+PUBLIC_CV = "assets/cv/lebenslauf-sergio-lattke.pdf"
 
 
 class PageParser(HTMLParser):
@@ -105,6 +106,7 @@ class SiteStructureTests(unittest.TestCase):
             "assets/styles.css",
             "assets/avatar.png",
             "assets/favicon.svg",
+            PUBLIC_CV,
             "assets/projects/provenance.json",
             "404.html",
             ".nojekyll",
@@ -251,6 +253,12 @@ class SiteStructureTests(unittest.TestCase):
             self.assertGreaterEqual(html.count(f'href="mailto:{email}"'), 4)
             self.assertIn(f">{email}</a>", html)
             self.assertEqual(set(mailtos), {email})
+
+    def test_public_cv_is_linked(self) -> None:
+        for relative_path in ("index.html", "de/index.html"):
+            page = parse(relative_path)
+            links = [href for href in page.hrefs if href.endswith(PUBLIC_CV)]
+            self.assertEqual(len(links), 2)
 
     def test_language_levels_are_current(self) -> None:
         expected = {

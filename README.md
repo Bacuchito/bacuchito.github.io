@@ -41,6 +41,8 @@ The tests cover both language versions: required files, project cards and their 
 │   ├── avatar.png.provenance.json
 │   ├── favicon.svg
 │   ├── styles.css
+│   ├── cv/
+│   │   └── lebenslauf-sergio-lattke.pdf
 │   └── projects/
 │       ├── anime-play.webp
 │       ├── docker-ts-app.webp
@@ -54,6 +56,10 @@ The tests cover both language versions: required files, project cards and their 
 ├── sitemap.xml
 └── .nojekyll
 ```
+
+## Public CV
+
+`assets/cv/lebenslauf-sergio-lattke.pdf` is the public, reduced CV: it omits street address, phone number, date of birth, photo and signature. The full application version is kept outside the published site and sent on request.
 
 ## Reference imagery
 
