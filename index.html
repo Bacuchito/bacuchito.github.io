@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light dark">
+  <title>Sergio Lattke — Software &amp; infrastructure</title>
+  <meta name="description" content="Portfolio of Sergio Lattke, a software developer in Germany. Open to Ausbildung (FIAE/FISI) and junior IT / DevOps roles. Public projects in web, APIs, Docker and CI/CD.">
+  <meta name="author" content="Sergio Lattke">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sergio Lattke — Software &amp; infrastructure">
+  <meta property="og:description" content="A GitHub-style overview of Sergio Lattke's public projects, stack and search for an Ausbildung or junior IT / DevOps role in Germany.">
+  <meta property="og:url" content="https://bacuchito.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://bacuchito.github.io/">
+  <link rel="alternate" hreflang="en" href="https://bacuchito.github.io/">
+  <link rel="alternate" hreflang="de" href="https://bacuchito.github.io/de/">
+  <link rel="alternate" hreflang="x-default" href="https://bacuchito.github.io/">
+  <meta name="theme-color" content="#161b22">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 16 16">
+      <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1.5" y="3.25" width="13" height="9.5" rx="1.5"/>
+        <path d="m2 4 6 4.5L14 4"/>
+      </g>
+    </symbol>
+    <symbol id="i-location" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 1.5A4.25 4.25 0 0 0 3.75 5.75c0 3.1 3.37 6.77 4.25 7.66.88-.89 4.25-4.56 4.25-7.66A4.25 4.25 0 0 0 8 1.5Z"/>
+        <circle cx="8" cy="5.75" r="1.4"/>
+      </g>
+    </symbol>
+    <symbol id="i-repo" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2.5 3.5A1.5 1.5 0 0 1 4 2h8a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 12 13H4a1.5 1.5 0 0 1-1.5-1.5v-8Z"/>
+        <path d="M5 4.5h6M5 7h6"/>
+      </g>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5.2 2h5.6l-.7 4.2 2 2.1v1.2H3.9V8.3l2-2.1L5.2 2Z"/>
+        <path d="M8 9.5V14"/>
+      </g>
+    </symbol>
+    <symbol id="i-file" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4.5 1.5h5L13 5v9.5H4.5v-13Z"/>
+        <path d="M9.5 1.5V5H13"/>
+      </g>
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 11 11 5M6 5h5v5"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="brand" href="#overview">
+        <span class="brand-mark" aria-hidden="true">SL</span>
+        <span class="brand-name">Sergio Lattke</span>
+        <span class="brand-handle">@Bacuchito</span>
+      </a>
+      <nav class="masthead__nav" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <nav class="language-switch" aria-label="Language">
+        <span class="language-switch__current" aria-current="page">EN</span>
+        <span class="language-switch__sep" aria-hidden="true">/</span>
+        <a href="de/" lang="de" hreflang="de">DE</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <aside class="profile" id="overview" aria-labelledby="profile-name">
+      <div class="profile__intro">
+        <a class="profile__avatar-link" href="https://github.com/Bacuchito" aria-label="Sergio Lattke on GitHub">
+          <img class="profile__avatar" src="assets/avatar.png" width="120" height="120" alt="Sergio Lattke's GitHub avatar">
+        </a>
+        <div class="profile__identity">
+          <h1 class="profile__name" id="profile-name">Sergio Lattke</h1>
+          <p class="profile__handle">@Bacuchito</p>
+          <p class="profile__role">Software development &amp; infrastructure</p>
+        </div>
+      </div>
+
+      <p class="status"><span class="status__dot" aria-hidden="true"></span>Open to Ausbildung &amp; junior IT roles</p>
+
+      <p class="profile__bio">I build practical web applications and reproducible infrastructure — from static apps with automated QA to containerized Python and TypeScript services with Nginx and CI/CD.</p>
+
+      <ul class="profile__meta">
+        <li>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-location"></use></svg>
+          <span>Germany</span>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>
+          <a href="mailto:sergiolattk@outlook.com">sergiolattk@outlook.com</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+          <a href="https://github.com/Bacuchito">github.com/Bacuchito</a>
+        </li>
+      </ul>
+
+      <div class="profile__actions">
+        <a class="button button--primary" href="mailto:sergiolattk@outlook.com">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>
+          Email me
+        </a>
+        <a class="button" href="https://github.com/Bacuchito">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+          GitHub
+        </a>
+      </div>
+    </aside>
+
+    <main class="content" id="main" tabindex="-1">
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section__header">
+          <h2 class="section__heading" id="projects-title">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>
+            Pinned
+          </h2>
+          <p class="section__lede">Five public repositories — source, engineering evidence and live demos where they exist.</p>
+        </div>
+
+        <div class="repo-grid">
+          <article class="repo-card">
+            <h3 class="repo-card__title">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-repo"></use></svg>
+              <a href="https://github.com/Bacuchito/Anime-Play">Anime-Play</a>
+            </h3>
+            <p class="repo-card__desc">Local-first AI roleplay platform with a visual-novel interface: custom worlds, characters, streaming chat and lore.</p>
+            <ul class="repo-card__tags" aria-label="Stack">
+              <li class="tag">FastAPI</li>
+              <li class="tag">React</li>
+              <li class="tag">SQLite</li>
+              <li class="tag">LLM</li>
+            </ul>
+            <p class="repo-card__proof">41 unit tests · streaming chat · GitHub Actions</p>
+            <div class="repo-card__foot">
+              <span class="repo-card__lang"><span class="lang-dot lang-dot--js" aria-hidden="true"></span>JavaScript</span>
+              <span class="repo-card__links">
+                <a href="https://github.com/Bacuchito/Anime-Play" aria-label="Open Anime-Play source code on GitHub">Code</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <h3 class="repo-card__title">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-repo"></use></svg>
+              <a href="https://github.com/Bacuchito/Docker-ts-app">Docker-ts-app</a>
+            </h3>
+            <p class="repo-card__desc">Containerized TypeScript REST API with MySQL 8, Nginx reverse proxy, automated tests and a Systemd unit.</p>
+            <ul class="repo-card__tags" aria-label="Stack">
+              <li class="tag">TypeScript</li>
+              <li class="tag">Express</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">Docker</li>
+            </ul>
+            <p class="repo-card__proof">Nginx reverse proxy · Systemd unit · Vagrant provisioning</p>
+            <div class="repo-card__foot">
+              <span class="repo-card__lang"><span class="lang-dot lang-dot--ts" aria-hidden="true"></span>TypeScript</span>
+              <span class="repo-card__links">
+                <a href="https://github.com/Bacuchito/Docker-ts-app" aria-label="Open Docker-ts-app source code on GitHub">Code</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <h3 class="repo-card__title">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-repo"></use></svg>
+              <a href="https://github.com/Bacuchito/Olena-Web">Olena Diakonova Portfolio</a>
+            </h3>
+            <p class="repo-card__desc">Editorial portfolio site for a fashion stylist in Germany — responsive, media-optimized and deployed on GitHub Pages.</p>
+            <ul class="repo-card__tags" aria-label="Stack">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">WebP</li>
+              <li class="tag">Responsive</li>
+            </ul>
+            <p class="repo-card__proof">Production client site · WebP/MP4 media pipeline</p>
+            <div class="repo-card__foot">
+              <span class="repo-card__lang"><span class="lang-dot lang-dot--css" aria-hidden="true"></span>CSS</span>
+              <span class="repo-card__links">
+                <a href="https://github.com/Bacuchito/Olena-Web" aria-label="Open Olena Diakonova Portfolio source code on GitHub">Code</a>
+                <a href="https://bacuchito.github.io/Olena-Web/" aria-label="Open the live Olena Diakonova Portfolio">Live demo</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <h3 class="repo-card__title">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-repo"></use></svg>
+              <a href="https://github.com/Bacuchito/uptime-monitor">Uptime &amp; Service Monitor</a>
+            </h3>
+            <p class="repo-card__desc">Self-hosted HTTP uptime and latency monitor with async probes, a status dashboard and Prometheus <code>/metrics</code>.</p>
+            <ul class="repo-card__tags" aria-label="Stack">
+              <li class="tag">Python</li>
+              <li class="tag">FastAPI</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">Docker</li>
+            </ul>
+            <p class="repo-card__proof">Async probe worker · Prometheus <code>/metrics</code> · CI</p>
+            <div class="repo-card__foot">
+              <span class="repo-card__lang"><span class="lang-dot lang-dot--py" aria-hidden="true"></span>Python</span>
+              <span class="repo-card__links">
+                <a href="https://github.com/Bacuchito/uptime-monitor" aria-label="Open uptime-monitor source code on GitHub">Code</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <h3 class="repo-card__title">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-repo"></use></svg>
+              <a href="https://github.com/Bacuchito/Ubung-b2" lang="de">Übung B2</a>
+            </h3>
+            <p class="repo-card__desc">Bilingual (ES/RU) exam prep workbench for telc Deutsch-Test für den Beruf B2 with evidence quotes, confidence levels and AI rubric grading.</p>
+            <ul class="repo-card__tags" aria-label="Stack">
+              <li class="tag">Python</li>
+              <li class="tag">Static site</li>
+              <li class="tag">Tests</li>
+              <li class="tag">A11y</li>
+            </ul>
+            <p class="repo-card__proof">149 smoke tests · 52 security checks · 77 design/a11y audits</p>
+            <div class="repo-card__foot">
+              <span class="repo-card__lang"><span class="lang-dot lang-dot--html" aria-hidden="true"></span>HTML</span>
+              <span class="repo-card__links">
+                <a href="https://github.com/Bacuchito/Ubung-b2" aria-label="Open Übung B2 source code on GitHub">Code</a>
+                <a href="https://bacuchito.github.io/Ubung-b2/" aria-label="Open the Übung B2 live demo">Live demo</a>
+              </span>
+            </div>
+          </article>
+
+          <a class="repo-card repo-card--all" href="https://github.com/Bacuchito?tab=repositories">
+            <span class="repo-card__all-head">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+              <span class="repo-card__all-title">All repositories</span>
+            </span>
+            <span class="repo-card__all-desc">Every public repository, including the profile README and the source of this site.</span>
+            <span class="repo-card__all-note">7 public repositories on GitHub</span>
+            <svg class="icon repo-card__all-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="file-panel">
+          <div class="file-panel__bar">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"></use></svg>
+            <span class="file-panel__name">README.md</span>
+          </div>
+          <div class="file-panel__body markdown">
+            <h2 id="about-title">About</h2>
+            <p>I'm Sergio, a developer based in Germany. I build practical web applications and reproducible infrastructure — from zero-dependency static apps with automated testing to containerized Python and TypeScript services with Nginx and CI/CD.</p>
+            <p>I'm looking for an <strong>Ausbildung</strong> as <em>Fachinformatiker für Anwendungsentwicklung</em> or <em>Systemintegration</em>, or a junior role in IT / DevOps.</p>
+            <h3>What I focus on</h3>
+            <ul>
+              <li>Interfaces that remain clear, responsive and accessible.</li>
+              <li>APIs and data layers in Python and TypeScript.</li>
+              <li>Tests, containers and delivery pipelines that make changes reproducible.</li>
+            </ul>
+            <p><strong>Languages:</strong> Spanish (native), English (fluent), German (B2 in preparation).</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stack" aria-labelledby="stack-title">
+        <div class="section__header">
+          <h2 class="section__heading" id="stack-title">Toolkit</h2>
+        </div>
+        <div class="toolkit-panel">
+          <dl class="toolkit">
+            <div class="toolkit__row">
+              <dt>Languages</dt>
+              <dd>
+                <ul class="chips">
+                  <li class="chip">Python</li>
+                  <li class="chip">TypeScript</li>
+                  <li class="chip">JavaScript</li>
+                  <li class="chip">HTML5</li>
+                  <li class="chip">CSS3</li>
+                  <li class="chip">SQL</li>
+                  <li class="chip">Bash</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="toolkit__row">
+              <dt>Frontend</dt>
+              <dd>
+                <ul class="chips">
+                  <li class="chip">React</li>
+                  <li class="chip">Vite</li>
+                  <li class="chip">Tailwind CSS</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="toolkit__row">
+              <dt>Backend &amp; data</dt>
+              <dd>
+                <ul class="chips">
+                  <li class="chip">FastAPI</li>
+                  <li class="chip">Express</li>
+                  <li class="chip">Flask</li>
+                  <li class="chip">REST APIs</li>
+                  <li class="chip">PostgreSQL</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">SQLite</li>
+                  <li class="chip">Firebase</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="toolkit__row">
+              <dt>Infrastructure</dt>
+              <dd>
+                <ul class="chips">
+                  <li class="chip">Docker</li>
+                  <li class="chip">Docker Compose</li>
+                  <li class="chip">Nginx</li>
+                  <li class="chip">Linux</li>
+                  <li class="chip">Systemd</li>
+                  <li class="chip">Prometheus</li>
+                  <li class="chip">Vagrant</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="toolkit__row">
+              <dt>Delivery &amp; quality</dt>
+              <dd>
+                <ul class="chips">
+                  <li class="chip">GitHub Actions</li>
+                  <li class="chip">pytest</li>
+                  <li class="chip">unittest</li>
+                  <li class="chip">ruff</li>
+                  <li class="chip">node:test</li>
+                  <li class="chip">Smoke / security / a11y audits</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <div class="contact-panel__copy">
+            <h2 class="section__heading" id="contact-title">Contact</h2>
+            <p class="contact-panel__lead">I'm looking for an Ausbildung (Fachinformatiker AE/SI) or a junior IT / DevOps role in Germany.</p>
+            <p>The fastest way to reach me is email. The rest of my public work is on GitHub.</p>
+            <p class="contact-panel__email"><a href="mailto:sergiolattk@outlook.com">sergiolattk@outlook.com</a></p>
+          </div>
+          <div class="contact-panel__actions">
+            <a class="button button--primary" href="mailto:sergiolattk@outlook.com">Email me</a>
+            <a class="button" href="https://github.com/Bacuchito">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>© 2026 Sergio Lattke · Built with plain HTML and CSS. No trackers.</p>
+      <p><a href="https://github.com/Bacuchito/bacuchito.github.io">Source on GitHub</a> · <a href="#overview">Back to top</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Internal design and planning material; the published site does not ship these.
+.impeccable/
+tasks/
+.agents/
+PRODUCT.md
+DESIGN.md
+
+# Local test and editor noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
