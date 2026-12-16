@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -18,6 +19,14 @@ LIVE_DEMO_URLS = {
     "https://bacuchito.github.io/Ubung-b2/",
 }
 SECTION_IDS = {"overview", "projects", "about", "stack", "contact"}
+PROJECT_IMAGE_FILES = {
+    "anime-play.webp",
+    "docker-ts-app.webp",
+    "github-repositories.webp",
+    "olena-web.webp",
+    "ubung-b2.webp",
+    "uptime-monitor.webp",
+}
 
 
 class PageParser(HTMLParser):
@@ -96,11 +105,15 @@ class SiteStructureTests(unittest.TestCase):
             "assets/styles.css",
             "assets/avatar.png",
             "assets/favicon.svg",
+            "assets/projects/provenance.json",
             "404.html",
             ".nojekyll",
         ):
             with self.subTest(path=relative_path):
                 self.assertTrue((ROOT / relative_path).is_file(), relative_path)
+        for image_name in PROJECT_IMAGE_FILES:
+            with self.subTest(path=image_name):
+                self.assertTrue((ROOT / "assets" / "projects" / image_name).is_file(), image_name)
 
     def test_english_page_is_complete(self) -> None:
         page = parse("index.html")
@@ -211,6 +224,34 @@ class SiteStructureTests(unittest.TestCase):
             self.assertIn("style-src 'self'", (metas["Content-Security-Policy"].get("content") or ""))
             self.assertEqual(page.scripts, 0, "no inline scripts are allowed on this static site")
 
+    def test_each_project_card_has_a_reference_image(self) -> None:
+        for relative_path in ("index.html", "de/index.html"):
+            html = (ROOT / relative_path).read_text(encoding="utf-8")
+            articles = re.findall(r'<article class="repo-card">(.*?)</article>', html, flags=re.S)
+            self.assertEqual(len(articles), 5)
+            for article in articles:
+                media = re.search(r'<div class="repo-card__media">\s*<img\s+([^>]+)>', article)
+                self.assertIsNotNone(media, "project card without a media image")
+                attributes = media.group(1)
+                self.assertRegex(attributes, r'src="(?:\.\./)?assets/projects/[^"]+\.webp"')
+                self.assertRegex(attributes, r'alt="[^"]+"')
+                self.assertRegex(attributes, r'width="1280"')
+                self.assertRegex(attributes, r'height="720"')
+            self.assertEqual(html.count('class="repo-card__media"'), 6)
+            self.assertRegex(
+                html,
+                r'<a class="repo-card repo-card--all"[^>]*>\s*<div class="repo-card__media">\s*<img\s+[^>]*src="(?:\.\./)?assets/projects/github-repositories\.webp"',
+            )
+
+    def test_dark_theme_is_forced(self) -> None:
+        for relative_path in ("index.html", "de/index.html"):
+            page = parse(relative_path)
+            metas = {meta.get("name") or meta.get("http-equiv"): meta for meta in page.metas if meta}
+            self.assertEqual((metas.get("color-scheme") or {}).get("content"), "dark")
+        css = (ROOT / "assets" / "styles.css").read_text(encoding="utf-8")
+        self.assertIn("color-scheme: dark", css)
+        self.assertNotIn("prefers-color-scheme", css)
+
     def test_language_metadata_is_complete(self) -> None:
         for relative_path, canonical in (
             ("index.html", "https://bacuchito.github.io/"),
@@ -240,6 +281,8 @@ class SiteStructureTests(unittest.TestCase):
             for image in page.images:
                 self.assertTrue(image.get("src", "").startswith(("assets/", "../assets/")))
                 self.assertTrue(image.get("alt", "").strip())
+                self.assertTrue(image.get("width"))
+                self.assertTrue(image.get("height"))
 
     def test_no_inline_styles_or_event_handlers(self) -> None:
         for relative_path in ("index.html", "de/index.html"):

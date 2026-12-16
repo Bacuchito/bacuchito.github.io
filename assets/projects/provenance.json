@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-16",
+  "note": "All project reference images are local assets. UI screenshots use the public demos or clean temporary local runs; no private database or API key is included.",
+  "images": [
+    {
+      "file": "ubung-b2.webp",
+      "project": "Übung B2",
+      "kind": "live website screenshot",
+      "source": "https://bacuchito.github.io/Ubung-b2/",
+      "capture": "1600x900 viewport, headless Chrome, 2026-12-16",
+      "notes": "The app header still uses its internal name, B2 Beruf — Test.",
+      "sha256": "435d58e5224b421655a930cee4eadd0469050caf65d30dd8e4ef49530759221d",
+      "dimensions": "1280x720",
+      "format": "WebP"
+    },
+    {
+      "file": "olena-web.webp",
+      "project": "Olena Diakonova Portfolio",
+      "kind": "live website screenshot",
+      "source": "https://bacuchito.github.io/Olena-Web/",
+      "capture": "1600x900 viewport, headless Chrome, 2026-12-16",
+      "sha256": "60a09a26039aa26fd4bcf23818c51535c288c2e48b6f1391f223392dd0e6a95f",
+      "dimensions": "1280x720",
+      "format": "WebP"
+    },
+    {
+      "file": "anime-play.webp",
+      "project": "Anime-Play",
+      "kind": "local demo screenshot",
+      "source": "https://github.com/Bacuchito/Anime-Play",
+      "capture": "Clean public checkout, temporary SQLite database, local Vite frontend and FastAPI backend, 1600x900 viewport, headless Chrome, 2026-12-16",
+      "notes": "Three synthetic sample worlds were created only for the capture; the demo database and the test API key were temporary and are not shipped.",
+      "sha256": "c8945017126d25eb38f34f4eb92395f4ebadeddf64c1c842fd5a1266ebee04b2",
+      "dimensions": "1280x720",
+      "format": "WebP"
+    },
+    {
+      "file": "uptime-monitor.webp",
+      "project": "uptime-monitor",
+      "kind": "local demo screenshot",
+      "source": "https://github.com/Bacuchito/uptime-monitor",
+      "capture": "Local run with temporary SQLite database, dark dashboard, 1600x900 viewport, headless Chrome, 2026-12-16",
+      "notes": "Six public probe targets were configured for the capture: GitHub profile, Übung B2, Olena Web, and the Ubung-b2, Anime-Play and Docker-ts-app repositories.",
+      "sha256": "592eed146bb773b314eddb990f71f31b978d6334a4326bcdf23693e15022bdc1",
+      "dimensions": "1280x720",
+      "format": "WebP"
+    },
+    {
+      "file": "docker-ts-app.webp",
+      "project": "Docker-ts-app",
+      "kind": "architecture diagram",
+      "source": "https://github.com/Bacuchito/Docker-ts-app",
+      "capture": "Authored HTML/CSS diagram rendered at 1600x900 in headless Chrome, 2026-12-16",
+      "notes": "Derived from the repository README and app code. This project has no browser UI.",
+      "sha256": "c73877f5573a1659baf7adf4c8fd46ab127af907afa03db31765dac98eebf277",
+      "dimensions": "1280x720",
+      "format": "WebP"
+    },
+    {
+      "file": "github-repositories.webp",
+      "project": "GitHub repositories",
+      "kind": "live website screenshot",
+      "source": "https://github.com/Bacuchito?tab=repositories",
+      "capture": "1600x900 viewport, dark mode, headless Chrome, 2026-12-16",
+      "notes": "Used on the all-repositories card; shows the public GitHub profile and repository list.",
+      "sha256": "40f97fe0465f16adbc2b56f1c2b57ed99af1ecaec0679eabe69187df6d259956",
+      "dimensions": "1280x720",
+      "format": "WebP"
+    }
+  ]
+}
