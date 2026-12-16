@@ -243,6 +243,15 @@ class SiteStructureTests(unittest.TestCase):
                 r'<a class="repo-card repo-card--all"[^>]*>\s*<div class="repo-card__media">\s*<img\s+[^>]*src="(?:\.\./)?assets/projects/github-repositories\.webp"',
             )
 
+    def test_contact_email_is_current(self) -> None:
+        email = "sergiolattke@gmail.com"
+        for relative_path in ("index.html", "de/index.html"):
+            html = (ROOT / relative_path).read_text(encoding="utf-8")
+            mailtos = re.findall(r'href="mailto:([^"]+)"', html)
+            self.assertGreaterEqual(html.count(f'href="mailto:{email}"'), 4)
+            self.assertIn(f">{email}</a>", html)
+            self.assertEqual(set(mailtos), {email})
+
     def test_dark_theme_is_forced(self) -> None:
         for relative_path in ("index.html", "de/index.html"):
             page = parse(relative_path)
