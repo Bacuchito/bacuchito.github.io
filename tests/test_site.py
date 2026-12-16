@@ -252,6 +252,17 @@ class SiteStructureTests(unittest.TestCase):
             self.assertIn(f">{email}</a>", html)
             self.assertEqual(set(mailtos), {email})
 
+    def test_language_levels_are_current(self) -> None:
+        expected = {
+            "index.html": "Spanish (native), English (fluent), German (B2)",
+            "de/index.html": "Spanisch (Muttersprache), Englisch (fließend), Deutsch (B2)",
+        }
+        for relative_path, phrase in expected.items():
+            html = (ROOT / relative_path).read_text(encoding="utf-8")
+            self.assertIn(phrase, html)
+            self.assertNotIn("B2 in preparation", html)
+            self.assertNotIn("B2-Vorbereitung", html)
+
     def test_dark_theme_is_forced(self) -> None:
         for relative_path in ("index.html", "de/index.html"):
             page = parse(relative_path)
